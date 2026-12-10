@@ -96,6 +96,8 @@ pip install -r requirements.txt
 copy .env.example .env           # Windows (cp on macOS / Linux), then fill in your values
 
 python -m streamlit run app.py
+
+python -m streamlit run app.py --server.port 8000 --server.address 0.0.0.0 --server.headless true
 ```
 
 Open http://localhost:8501 → upload the sample PDF → **Ingest/Process Document** → ask a question.
