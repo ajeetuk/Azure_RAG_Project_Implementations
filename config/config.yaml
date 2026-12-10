@@ -1,0 +1,23 @@
+# Non-secret settings. Endpoints, keys and deployment names live in .env
+# (locally) or in the Azure Web App "Environment variables" (in the cloud).
+
+chunking:
+  chunk_size: 1000
+  chunk_overlap: 200
+  separators: ["\n\n", "\n", ".", " ", ""]
+
+azure_openai:
+  api_version: "2024-12-01-preview"   # overridden by AZURE_OPENAI_API_VERSION if set
+
+vector_store:
+  provider: azure_ai_search
+  index_name: financial-policy-index  # overridden by AZURE_SEARCH_INDEX_NAME if set
+
+retriever:
+  # similarity = vector only | hybrid = vector + keyword
+  search_type: hybrid
+  k: 5
+
+llm:
+  # null = model default (needed for reasoning models such as gpt-5 / o-series)
+  temperature: null
