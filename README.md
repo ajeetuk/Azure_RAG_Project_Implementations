@@ -123,7 +123,7 @@ You do **not** create the index yourself – the app creates it the first time y
 ## Part 3 – Run the app locally
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/ajeetuk/Azure_RAG_Project_Implementations.git
 cd Azure_RAG_Project_Implementations
 
 python -m venv venv
