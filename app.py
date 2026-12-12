@@ -38,7 +38,7 @@ if uploaded_file is not None:
 # Question Answering
 st.subheader("Ask a question about the financial policies")
 
-question = st.text_area(
+question = st.text_input(
     "Enter your question here",
     key="question_input",
     placeholder="e.g. What are the quotation requirements based on purchase value?",
